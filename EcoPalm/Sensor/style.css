@@ -1,0 +1,113 @@
+:root {
+    --rugged-green: #4a7c44;
+    --dark-green: #2d4d2a;
+    --screen-bg: #c5d1c0;
+    --solar-blue: #2c3e50;
+}
+
+body {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container Perangkat */
+.device-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+/* Panel Surya */
+.solar-panel {
+    width: 140px;
+    height: 70px;
+    background: var(--solar-blue);
+    border: 4px solid #333;
+    transform: perspective(100px) rotateX(20deg);
+    margin-bottom: -10px;
+    z-index: 2;
+    background-image: 
+        linear-gradient(white 1px, transparent 1px),
+        linear-gradient(90deg, white 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+/* Badan Sensor (Kotak Hijau) */
+.sensor-unit {
+    width: 180px;
+    background: var(--rugged-green);
+    border: 6px solid var(--dark-green);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* Antena */
+.antenna {
+    width: 8px;
+    height: 60px;
+    background: #333;
+    position: absolute;
+    right: -15px;
+    top: 20px;
+    border-radius: 4px;
+}
+
+/* Layar Interaksi */
+.display-screen {
+    background: var(--screen-bg);
+    border: 4px solid #333;
+    height: 80px;
+    margin-bottom: 15px;
+    padding: 5px;
+    font-family: 'Courier New', Courier, monospace;
+    color: #222;
+}
+
+.screen-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    font-weight: bold;
+    border-bottom: 1px solid #555;
+}
+
+/* Keypad */
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+.key {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    border-bottom: 3px solid #000;
+}
+
+.key:active {
+    transform: translateY(2px);
+    border-bottom: 1px solid #000;
+}
+
+.enter { background: #e67e22; }
+.special { background: #7f8c8d; }
+
+/* Tiang Penyangga */
+.stake {
+    width: 15px;
+    height: 150px;
+    background: #95a5a6;
+    border: 2px solid #7f8c8d;
+}
